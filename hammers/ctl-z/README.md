@@ -18,7 +18,7 @@ Add to `~/.config/fish/config.fish`:
 
 ```fish
 if status is-interactive; and not set -q CTL_Z_ACTIVE; and test -t 0; and test -t 1
-    exec ~/.local/bin/ctl-z --shell fish
+    exec ~/.local/bin/ctl-z shell fish
 end
 ```
 
@@ -34,7 +34,7 @@ Add to `~/.bashrc`:
 
 ```bash
 if [[ $- == *i* && -z ${CTL_Z_ACTIVE+x} && -t 0 && -t 1 ]]; then
-    exec ~/.local/bin/ctl-z --shell bash
+    exec ~/.local/bin/ctl-z shell bash
 fi
 ```
 
@@ -50,7 +50,7 @@ Add to `~/.zshrc`:
 
 ```zsh
 if [[ -o interactive && -z ${CTL_Z_ACTIVE+x} && -t 0 && -t 1 ]]; then
-    exec ~/.local/bin/ctl-z --shell zsh
+    exec ~/.local/bin/ctl-z shell zsh
 fi
 ```
 
