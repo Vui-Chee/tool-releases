@@ -3,16 +3,16 @@
 Install the latest stable spamd release on macOS or Linux. The installer uses Git to find the latest `spamd-vX.Y.Z` tag and downloads the binary for your machine.
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Vui-Chee/tool-releases/master/hammers/spamd/install.sh -o install-spamd.sh && sh install-spamd.sh
+curl -fsSL https://raw.githubusercontent.com/Vui-Chee/tool-releases/master/hammers/spamd/install.sh -o install-spamd.sh && sh install-spamd.sh && rm -f install-spamd.sh
 ```
 
 With wget, run
 
 ```sh
-wget -O install-spamd.sh https://raw.githubusercontent.com/Vui-Chee/tool-releases/master/hammers/spamd/install.sh && sh install-spamd.sh
+wget -O install-spamd.sh https://raw.githubusercontent.com/Vui-Chee/tool-releases/master/hammers/spamd/install.sh && sh install-spamd.sh && rm -f install-spamd.sh
 ```
 
-The installer writes to `/usr/local/bin` and uses sudo if needed. To install in your home directory, run `BIN_DIR="$HOME/.local/bin" sh install-spamd.sh` and include that directory on your `PATH`.
+The installer writes to `/usr/local/bin` and uses sudo if needed. To install in your home directory, replace `sh install-spamd.sh` in either command above with `BIN_DIR="$HOME/.local/bin" sh install-spamd.sh` and include that directory on your `PATH`.
 
 ## Manual download
 
