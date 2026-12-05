@@ -11,3 +11,4 @@ Each tool is maintained in its own source repository. Download the binary for yo
 ## Tools
 
 * [ctl-z](hammers/ctl-z/README.md) — Switch between a shell prompt and running processes.
+* [spamd](hammers/spamd/README.md) — Preview Markdown files in your browser as you edit.
